@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Side Questions（侧边多窗口临时对话）",
+    "description": "基于主会话及实时生成内容，在侧边任务栏同时打开多个标签、分屏或独立浮窗临时对话，不打断主会话。",
+    "detail": "docs/DETAIL.md"
+  }
+}

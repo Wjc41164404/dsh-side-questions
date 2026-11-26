@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Side Questions",
+    "description": "Multi-window side task bar and temporary chats based on main or live-generating context without interrupting the main conversation.",
+    "detail": "docs/DETAIL.md"
+  }
+}
